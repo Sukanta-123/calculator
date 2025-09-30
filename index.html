@@ -8,5 +8,181 @@
 </head>
 <body>
     
+    <div class="calculator-bg">
+        <h1>Calculator</h1>
+        <div class="number-container">
+            <div class="button">
+                <button
+                 onclick="
+                  calculation += 1;
+                  console.log(calculation);
+                 "
+                >1</button>
+            </div>
+            <div class="button">
+                <button
+                onclick="
+                  calculation += 2;
+                  console.log(calculation);
+                 "
+                >2</button>
+            </div>
+            <div class="button">
+                <button
+                onclick="
+                  calculation += 3;
+                  console.log(calculation);
+                 "
+                >3</button>
+            </div>
+            <div class="button-same">
+                <button
+                onclick="
+                  calculation += '+';
+                  console.log(calculation);
+                 "
+                >+</button>
+            </div>
+            <div class="button">
+                <button
+                onclick="
+                  calculation += 4;
+                  console.log(calculation);
+                 "
+                >4</button>
+            </div>
+            <div class="button">
+                <button
+                onclick="
+                  calculation += 5;
+                  console.log(calculation);
+                 "
+                >5</button>
+            </div>
+            <div class="button">
+                <button
+                onclick="
+                  calculation += 6;
+                  console.log(calculation);
+                 "
+                >6</button>
+            </div>
+            <div class="button-same">
+                <button
+                onclick="
+                  calculation += '-';
+                  console.log(calculation);
+                 "
+                >-</button>
+            </div>
+            <div class="button">
+                <button
+                onclick="
+                  calculation += 7;
+                  console.log(calculation);
+                 "
+                >7</button>
+            </div>
+            <div class="button">
+                <button
+                onclick="
+                  calculation += 8;
+                  console.log(calculation);
+                 "
+                >8</button>
+            </div>
+            <div class="button">
+                <button
+                onclick="
+                  calculation += 9;
+                  console.log(calculation);
+                 "
+                >9</button>
+            </div>
+            <div class="button-same">
+                <button
+                onclick="
+                  calculation += '*';
+                  console.log(calculation);
+                 "
+                >*</button>
+            </div>
+            <div class="button">
+                <button
+                onclick="
+                  calculation += 0;
+                  console.log(calculation);
+                 "
+                >0</button>
+            </div>
+            <div class="button">
+                <button
+                onclick="
+                  calculation += '.';
+                  console.log(calculation);
+                 "
+                >.</button>
+            </div>
+            <div class="button">
+                <button
+                onclick="
+                  calculation = eval(calculation);
+                  console.log(calculation);
+                 "
+                >=</button>
+            </div>
+            <div class="button-same">
+                <button
+                onclick="
+                  calculation += '/';
+                  console.log(calculation);
+                 "
+                >/</button>
+            </div>
+            <div class="button">
+                <button
+                onclick="
+                  calculation = '';
+                  console.log(`Cleared${calculation}`);
+                 "
+                >AC</button>
+            </div>  
+        </div>
+    </div>
+    <script>
+        let calculation = '';
+    </script>
+    <!-- <button
+     onclick="
+     calculation += '1';
+     console.log(calculation);
+     "
+    >1</button>
+    <button
+     onclick="
+     calculation += '2';
+     console.log(calculation);
+     "
+    >2</button>
+    <button
+     onclick="
+     calculation += '3';
+     console.log(calculation);
+     "
+    >3</button>
+    <button
+     onclick="
+     calculation += '+';
+     console.log(calculation);
+     "
+    >+</button>
+    <button
+     onclick="
+      calculation = eval(calculation);
+      console.log(calculation);
+     "
+    >=</button> -->
+
+    
 </body>
 </html>
